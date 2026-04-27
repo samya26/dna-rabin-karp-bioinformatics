@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="460" viewBox="0 0 400 460">
+  <rect width="400" height="460" rx="16" fill="white" stroke="#0f6e56" stroke-width="3"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="400" height="60" rx="16" fill="#0f6e56"/>
+  <rect x="0" y="44" width="400" height="16" fill="#0f6e56"/>
+  <text x="200" y="38" font-family="monospace" font-size="14" font-weight="bold" fill="white" text-anchor="middle">🧬 DNA Rabin-Karp — GitHub</text>
+  
+  <!-- QR code zone -->
+  <rect x="80" y="80" width="240" height="240" rx="8" fill="#f8f8f8" stroke="#ddd" stroke-width="1"/>
+  
+  <!-- QR corner squares (finder patterns) -->
+  <!-- Top-left -->
+  <rect x="92" y="92" width="56" height="56" rx="4" fill="#1d9e75"/>
+  <rect x="101" y="101" width="38" height="38" rx="2" fill="white"/>
+  <rect x="110" y="110" width="20" height="20" rx="1" fill="#1d9e75"/>
+  <!-- Top-right -->
+  <rect x="252" y="92" width="56" height="56" rx="4" fill="#1d9e75"/>
+  <rect x="261" y="101" width="38" height="38" rx="2" fill="white"/>
+  <rect x="270" y="110" width="20" height="20" rx="1" fill="#1d9e75"/>
+  <!-- Bottom-left -->
+  <rect x="92" y="252" width="56" height="56" rx="4" fill="#1d9e75"/>
+  <rect x="101" y="261" width="38" height="38" rx="2" fill="white"/>
+  <rect x="110" y="270" width="20" height="20" rx="1" fill="#1d9e75"/>
+  
+  <!-- Timing pattern dots -->
+  <rect x="156" y="92" width="8" height="8" fill="#1d9e75"/>
+  <rect x="172" y="92" width="8" height="8" fill="#1d9e75"/>
+  <rect x="188" y="92" width="8" height="8" fill="#1d9e75"/>
+  <rect x="204" y="92" width="8" height="8" fill="#1d9e75"/>
+  <rect x="220" y="92" width="8" height="8" fill="#1d9e75"/>
+  <rect x="236" y="92" width="8" height="8" fill="#1d9e75"/>
+  <rect x="92" y="156" width="8" height="8" fill="#1d9e75"/>
+  <rect x="92" y="172" width="8" height="8" fill="#1d9e75"/>
+  <rect x="92" y="188" width="8" height="8" fill="#1d9e75"/>
+  <rect x="92" y="204" width="8" height="8" fill="#1d9e75"/>
+  <rect x="92" y="220" width="8" height="8" fill="#1d9e75"/>
+  <rect x="92" y="236" width="8" height="8" fill="#1d9e75"/>
+  
+  <!-- Random data dots (simulated QR data area) -->
+  <rect x="156" y="156" width="8" height="8" fill="#1d9e75"/>
+  <rect x="172" y="164" width="8" height="8" fill="#1d9e75"/>
+  <rect x="188" y="156" width="8" height="8" fill="#1d9e75"/>
+  <rect x="204" y="172" width="8" height="8" fill="#1d9e75"/>
+  <rect x="220" y="156" width="8" height="8" fill="#1d9e75"/>
+  <rect x="236" y="164" width="8" height="8" fill="#1d9e75"/>
+  <rect x="156" y="180" width="8" height="8" fill="#1d9e75"/>
+  <rect x="204" y="188" width="8" height="8" fill="#1d9e75"/>
+  <rect x="220" y="180" width="8" height="8" fill="#1d9e75"/>
+  <rect x="156" y="204" width="8" height="8" fill="#1d9e75"/>
+  <rect x="172" y="212" width="8" height="8" fill="#1d9e75"/>
+  <rect x="188" y="204" width="8" height="8" fill="#1d9e75"/>
+  <rect x="220" y="204" width="8" height="8" fill="#1d9e75"/>
+  <rect x="236" y="212" width="8" height="8" fill="#1d9e75"/>
+  <rect x="172" y="228" width="8" height="8" fill="#1d9e75"/>
+  <rect x="204" y="228" width="8" height="8" fill="#1d9e75"/>
+  <rect x="236" y="220" width="8" height="8" fill="#1d9e75"/>
+  <rect x="252" y="164" width="8" height="8" fill="#1d9e75"/>
+  <rect x="268" y="156" width="8" height="8" fill="#1d9e75"/>
+  <rect x="284" y="172" width="8" height="8" fill="#1d9e75"/>
+  <rect x="300" y="164" width="8" height="8" fill="#1d9e75"/>
+  <rect x="252" y="188" width="8" height="8" fill="#1d9e75"/>
+  <rect x="268" y="196" width="8" height="8" fill="#1d9e75"/>
+  <rect x="284" y="188" width="8" height="8" fill="#1d9e75"/>
+  <rect x="252" y="212" width="8" height="8" fill="#1d9e75"/>
+  <rect x="300" y="220" width="8" height="8" fill="#1d9e75"/>
+  <rect x="100" y="252" width="8" height="8" fill="#1d9e75"/>
+  <rect x="116" y="260" width="8" height="8" fill="#1d9e75"/>
+  <rect x="164" y="260" width="8" height="8" fill="#1d9e75"/>
+  <rect x="180" y="252" width="8" height="8" fill="#1d9e75"/>
+  <rect x="196" y="260" width="8" height="8" fill="#1d9e75"/>
+  <rect x="164" y="276" width="8" height="8" fill="#1d9e75"/>
+  <rect x="196" y="276" width="8" height="8" fill="#1d9e75"/>
+  <rect x="212" y="268" width="8" height="8" fill="#1d9e75"/>
+  <rect x="228" y="260" width="8" height="8" fill="#1d9e75"/>
+  <rect x="244" y="276" width="8" height="8" fill="#1d9e75"/>
+  <rect x="260" y="260" width="8" height="8" fill="#1d9e75"/>
+  <rect x="276" y="268" width="8" height="8" fill="#1d9e75"/>
+  <rect x="292" y="276" width="8" height="8" fill="#1d9e75"/>
+  <rect x="308" y="260" width="8" height="8" fill="#1d9e75"/>
+
+  <!-- Center label -->
+  <rect x="160" y="190" width="80" height="24" rx="4" fill="white" stroke="#1d9e75" stroke-width="1.5"/>
+  <text x="200" y="206" font-family="monospace" font-size="10" font-weight="bold" fill="#0f6e56" text-anchor="middle">GITHUB</text>
+
+  <!-- URL instruction -->
+  <text x="200" y="350" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Replace with your GitHub repo URL</text>
+  <text x="200" y="370" font-family="monospace" font-size="10" fill="#555" text-anchor="middle">github.com/YOUR_USERNAME/</text>
+  <text x="200" y="385" font-family="monospace" font-size="10" fill="#555" text-anchor="middle">dna-rabin-karp-bioinformatics</text>
+  
+  <!-- How to generate note -->
+  <rect x="20" y="405" width="360" height="42" rx="8" fill="#e1f5ee" stroke="#9fe1cb" stroke-width="1"/>
+  <text x="200" y="420" font-family="Arial, sans-serif" font-size="10" fill="#085041" text-anchor="middle" font-weight="bold">📱 Generate real QR: qr-code-generator.com</text>
+  <text x="200" y="437" font-family="Arial, sans-serif" font-size="9" fill="#0f6e56" text-anchor="middle">Paste your GitHub URL → Download PNG → Place on poster</text>
+</svg>
